@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover Kerala with Gills</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay-text slide-in-left">Discover God's Own Country with Gills</div>
+    <div class="slider">
+      <img src="images/kathakali.jpg" alt="Kathakali">
+      <img src="images/kalaripayattu.jpg" alt="Kalaripayattu">
+      <img src="images/munnar.jpg" alt="Munnar">
+      <img src="images/houseboat.jpg" alt="Alleppey Houseboat">
+      <img src="images/mohiniyattam.jpg" alt="Mohiniyattam">
+    </div>
+  </header>
+
+  <section class="about">
+    <img src="images/gills_photo.jpg" alt="Gills Photo">
+    <div class="text">
+      <h2>About Gills</h2>
+      <p>Meet Gills, your friendly guide through the heart of Kerala. With years of travel experience and deep love for the culture and people, Gills curates memorable journeys across South India.</p>
+    </div>
+  </section>
+
+  <section class="top-destinations">
+    <h2>Top Destinations</h2>
+    <div class="dest-list">
+      <div class="dest">
+        <h3>Munnar</h3>
+        <p>Explore the lush tea plantations, visit Eravikulam National Park, and enjoy peaceful nature walks. [No hotel/vehicle included]</p>
+      </div>
+      <div class="dest">
+        <h3>Alleppey</h3>
+        <p>Relax on a serene houseboat, cruise through backwaters, and visit traditional Kerala villages. [No hotel/vehicle included]</p>
+      </div>
+      <div class="dest">
+        <h3>Kochi</h3>
+        <p>Walk through Fort Kochi, admire colonial architecture, and watch Kathakali performances. [No hotel/vehicle included]</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="review">
+      <p>“Best trip ever! Gills made Kerala unforgettable.”</p>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="review">
+      <p>“Highly recommend for authentic experiences.”</p>
+      <div class="stars">★★★★☆</div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/img1.jpg" alt="Gallery Image 1">
+      <img src="images/img2.jpg" alt="Gallery Image 2">
+      <img src="images/img3.jpg" alt="Gallery Image 3">
+      <img src="images/img4.jpg" alt="Gallery Image 4">
+      <img src="images/img5.jpg" alt="Gallery Image 5">
+      <img src="images/img6.jpg" alt="Gallery Image 6">
+      <img src="images/img7.jpg" alt="Gallery Image 7">
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact: +91 8848334404</p>
+    <a href="https://www.instagram.com/discoverkeralawithgills" target="_blank" class="insta-btn">Follow on Instagram</a>
+  </footer>
+</body>
+</html>
